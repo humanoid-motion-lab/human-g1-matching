@@ -1,0 +1,23 @@
+[[stages]]
+id = "M01"
+status = "READY"
+after = []
+outputs = ["intake_checklist.md", "contract_review.md"]
+
+[[stages]]
+id = "M02"
+status = "NOT_STARTED"
+after = ["M01"]
+outputs = ["candidates.csv", "joint_mapping.json"]
+
+[[stages]]
+id = "M03"
+status = "NOT_STARTED"
+after = ["M02"]
+outputs = ["alignment.json", "comparison_review.md"]
+
+[[stages]]
+id = "M04"
+status = "NOT_STARTED"
+after = ["M03"]
+outputs = ["approved_pairs.csv", "handoff.md"]
